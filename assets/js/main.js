@@ -648,14 +648,7 @@ function initSkillFilters() {
     const skillCloud = document.getElementById('skill-cloud');
     if (!filters.length || !skillCloud) return;
 
-    const categories = {
-        language: ['c#', 'java', 'c++', 'javascript', 'typescript', 'python', 'html/css'],
-        framework: ['asp.net', 'spring', 'react', 'vue', 'tailwind', 'bootstrap', 'scss', 'entity'],
-        data: ['sql', 'postgresql', 'ms sql', 'mysql', 'mongodb', 'database'],
-        tool: ['git', 'docker', 'linux', 'jira', 'postman', 'selenium', 'photoshop', 'rest', 'ci/cd', 'clean arch']
-    };
-
-    const chips = Array.from(skillCloud.children).filter((chip) => chip.tagName === 'DIV' && chip.textContent.trim());
+    const chips = Array.from(skillCloud.querySelectorAll('[data-skill-category]'));
 
     filters.forEach((button) => {
         button.addEventListener('click', () => {
@@ -663,8 +656,7 @@ function initSkillFilters() {
             filters.forEach((item) => item.classList.toggle('is-active', item === button));
 
             chips.forEach((chip) => {
-                const text = chip.textContent.toLowerCase();
-                const isMatch = filter === 'all' || categories[filter].some((keyword) => text.includes(keyword));
+                const isMatch = filter === 'all' || chip.dataset.skillCategory === filter;
                 chip.classList.toggle('is-muted', !isMatch);
             });
         });
