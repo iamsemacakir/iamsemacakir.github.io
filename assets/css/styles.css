@@ -1012,3 +1012,118 @@ body.is-locked {
     transform: scaleX(1);
   }
 }
+
+/* --- Phone polish (layout and sizing only; the look stays the same) --- */
+@media (max-width: 639px) {
+  /* Hero: shorter, bigger signature, no arrow overlapping the stat cards */
+  #welcomePage {
+    min-height: max(82svh, 560px);
+    padding-top: 6rem;
+    padding-bottom: 4.5rem;
+  }
+
+  #welcomePage .signature-svg {
+    width: 100%;
+    height: 150px;
+  }
+
+  .signature-stroke,
+  .signature-fill {
+    font-size: 150px;
+  }
+
+  #welcomePage [data-scroll-target="about"] {
+    display: none;
+  }
+
+  #welcomePage + section {
+    margin-top: -1.5rem;
+  }
+
+  .quick-stat {
+    padding: 14px 16px;
+  }
+
+  .quick-stat-label {
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+  }
+
+  /* Less empty space between sections */
+  #about,
+  #experience,
+  #skills,
+  #projects,
+  #certificates,
+  #contact {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  #experience .mb-16,
+  #projects .mb-16,
+  #certificates .mb-16 {
+    margin-bottom: 2.5rem;
+  }
+
+  /* About card: a little more room for the text, slightly bigger photo */
+  #about .shadow-paper {
+    padding: 1.75rem 1.4rem;
+  }
+
+  .polaroid-style.float-right {
+    width: 7.25rem;
+    margin-left: 0.85rem;
+  }
+
+  /* Tech toolkit: tighter, more compact chips so it isn't two screens long */
+  #skills h2 {
+    margin-bottom: 2rem;
+  }
+
+  #skills .mb-10 {
+    margin-bottom: 1.75rem;
+  }
+
+  .skill-filter {
+    padding: 0.45rem 0.8rem;
+    font-size: 0.66rem;
+  }
+
+  #skill-cloud {
+    gap: 0.6rem;
+  }
+
+  #skill-cloud [data-skill-category="language"] {
+    padding: 0.55rem 0.85rem;
+    font-size: 0.8rem;
+  }
+
+  #skill-cloud [data-skill-category="language"] i {
+    font-size: 1.25rem;
+  }
+
+  #skill-cloud [data-skill-category="framework"],
+  #skill-cloud [data-skill-category="data"],
+  #skill-cloud [data-skill-category="ai"] {
+    padding: 0.4rem 0.75rem;
+    font-size: 0.7rem;
+  }
+
+  #skill-cloud [data-skill-category="tool"] {
+    font-size: 0.68rem;
+  }
+
+  /* Contact: e-mail on one line, comfortable padding */
+  #contact .contact-email {
+    font-size: 1.6rem;
+  }
+
+  /* Footer: keep the line off the screen edges */
+  footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    line-height: 1.6;
+    text-wrap: balance;
+  }
+}
