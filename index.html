@@ -19,12 +19,12 @@
 
     <!-- Browsers keep these files for a while. Change ?v= (today's date, plus a letter for a 2nd change that day) whenever main.js or the CSS changes,
          so visitors get the new files together with the new page. -->
-    <script src="assets/js/main.js?v=20261124c" defer></script>
+    <script src="assets/js/main.js?v=20261210" defer></script>
 
     <link rel="stylesheet" href="assets/css/styles.css?v=20261111">
     <!-- Tailwind is pre-built (no in-browser compiler). After adding NEW Tailwind classes, rebuild it with:
          npx tailwindcss@3.4.17 -i assets/css/tailwind.input.css -o assets/css/tailwind.css --minify -->
-    <link rel="stylesheet" href="assets/css/tailwind.css?v=20261124b">
+    <link rel="stylesheet" href="assets/css/tailwind.css?v=20261210">
 </head>
 
 <body class="selection:bg-primary selection:text-white relative">
@@ -395,29 +395,58 @@
 
             <div class="grid lg:grid-cols-2 gap-12 lg:gap-16">
 
-                <div class="relative bg-[#FFFBEA] dark:bg-[#2c2715] p-8 md:p-10 rounded shadow-paper border border-[#F2E5B5] dark:border-[#423a1a] transform -rotate-1 h-fit"
-                    data-aos="fade-up">
-                    <div class="tape top-[-10px] left-[20%] w-24"></div>
-                    <div class="flex flex-wrap justify-between items-start mb-6 gap-4">
-                        <div>
-                            <h3 class="font-mono font-bold text-xl text-ink dark:text-white lang-text"
-                                data-key="exp_role">Math & Programming Teacher</h3>
-                            <p class="font-handwriting text-3xl text-primary mt-1">EduQuest</p>
+                <div class="space-y-10">
+
+                    <div class="relative bg-[#EFF6FF] dark:bg-[#15213a] p-8 md:p-10 rounded shadow-paper border border-[#BFDBFE] dark:border-[#233a66] transform rotate-1 h-fit"
+                        data-aos="fade-up">
+                        <div class="tape top-[-10px] right-[20%] w-24"></div>
+                        <div class="flex flex-wrap justify-between items-start mb-6 gap-4">
+                            <div>
+                                <h3 class="font-mono font-bold text-xl text-ink dark:text-white lang-text"
+                                    data-key="intern_role">Java Backend Intern</h3>
+                                <p class="font-handwriting text-3xl text-primary mt-1">Atomity</p>
+                            </div>
+                            <span class="font-mono text-xs font-bold bg-ink text-white px-3 py-1.5 rounded lang-text"
+                                data-key="intern_date">Dec 2026 - Present</span>
                         </div>
-                        <span class="font-mono text-xs font-bold bg-ink text-white px-3 py-1.5 rounded lang-text"
-                            data-key="exp_date">Jan 2026 - Present</span>
+                        <ul class="font-mono text-sm text-gray-700 dark:text-gray-300 space-y-4 list-none mt-6">
+                            <li class="flex items-start"><span class="text-primary font-bold mr-2">></span> <span
+                                    class="lang-text" data-key="intern_li1">Build and extend REST APIs and backend services
+                                    with Java and Spring Boot.</span></li>
+                            <li class="flex items-start"><span class="text-primary font-bold mr-2">></span> <span
+                                    class="lang-text" data-key="intern_li2">Work on authentication, role-based access
+                                    control and PostgreSQL schemas.</span></li>
+                            <li class="flex items-start"><span class="text-primary font-bold mr-2">></span> <span
+                                    class="lang-text" data-key="intern_li3">Write unit and integration tests and take part
+                                    in code reviews.</span></li>
+                        </ul>
                     </div>
-                    <ul class="font-mono text-sm text-gray-700 dark:text-gray-300 space-y-4 list-none mt-6">
-                        <li class="flex items-start"><span class="text-primary font-bold mr-2">></span> <span
-                                class="lang-text" data-key="exp_li1">Teach programming languages (C++, C#, JavaScript,
-                                Python, etc.) and Mathematics to students from 1st to 12th grade.</span></li>
-                        <li class="flex items-start"><span class="text-primary font-bold mr-2">></span> <span
-                                class="lang-text" data-key="exp_li2">Design structured learning materials improving
-                                student comprehension and analytical thinking.</span></li>
-                        <li class="flex items-start"><span class="text-primary font-bold mr-2">></span> <span
-                                class="lang-text" data-key="exp_li3">Adapt teaching approaches and methodologies for
-                                different learning levels to foster problem-solving skills.</span></li>
-                    </ul>
+
+                    <div class="relative bg-[#FFFBEA] dark:bg-[#2c2715] p-8 md:p-10 rounded shadow-paper border border-[#F2E5B5] dark:border-[#423a1a] transform -rotate-1 h-fit"
+                        data-aos="fade-up">
+                        <div class="tape top-[-10px] left-[20%] w-24"></div>
+                        <div class="flex flex-wrap justify-between items-start mb-6 gap-4">
+                            <div>
+                                <h3 class="font-mono font-bold text-xl text-ink dark:text-white lang-text"
+                                    data-key="exp_role">Math & Programming Teacher</h3>
+                                <p class="font-handwriting text-3xl text-primary mt-1">EduQuest</p>
+                            </div>
+                            <span class="font-mono text-xs font-bold bg-ink text-white px-3 py-1.5 rounded lang-text"
+                                data-key="exp_date">Jan 2026 - Present</span>
+                        </div>
+                        <ul class="font-mono text-sm text-gray-700 dark:text-gray-300 space-y-4 list-none mt-6">
+                            <li class="flex items-start"><span class="text-primary font-bold mr-2">></span> <span
+                                    class="lang-text" data-key="exp_li1">Teach programming languages (C++, C#, JavaScript,
+                                    Python, etc.) and Mathematics to students from 1st to 12th grade.</span></li>
+                            <li class="flex items-start"><span class="text-primary font-bold mr-2">></span> <span
+                                    class="lang-text" data-key="exp_li2">Design structured learning materials improving
+                                    student comprehension and analytical thinking.</span></li>
+                            <li class="flex items-start"><span class="text-primary font-bold mr-2">></span> <span
+                                    class="lang-text" data-key="exp_li3">Adapt teaching approaches and methodologies for
+                                    different learning levels to foster problem-solving skills.</span></li>
+                        </ul>
+                    </div>
+
                 </div>
 
                 <div class="space-y-8" data-aos="fade-up" data-aos-delay="100">
