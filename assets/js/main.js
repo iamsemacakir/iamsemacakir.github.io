@@ -76,6 +76,23 @@ const translations = {
     lang_de: { en: "German", bg: "Немски", tr: "Almanca" },
     journey_title: { en: "The Journey", bg: "Пътят", tr: "Yolculuk" },
     journey_subtitle: { en: "Experience & Education", bg: "Опит и образование", tr: "Deneyim ve Eğitim" },
+    intern_role: { en: "Java Backend Intern", bg: "Java Backend стажант", tr: "Java Backend Stajyeri" },
+    intern_date: { en: "Dec 2026 - Present", bg: "Декември 2026 - до момента", tr: "Aralık 2026 - Günümüz" },
+    intern_li1: {
+        en: "Build and extend REST APIs and backend services with Java and Spring Boot.",
+        bg: "Разработвам и надграждам REST API и backend услуги с Java и Spring Boot.",
+        tr: "Java ve Spring Boot ile REST API'ler ve backend servisleri geliştiriyorum."
+    },
+    intern_li2: {
+        en: "Work on authentication, role-based access control and PostgreSQL schemas.",
+        bg: "Работя по автентикация, контрол на достъпа според ролите и PostgreSQL схеми.",
+        tr: "Kimlik doğrulama, rol tabanlı erişim kontrolü ve PostgreSQL şemaları üzerinde çalışıyorum."
+    },
+    intern_li3: {
+        en: "Write unit and integration tests and take part in code reviews.",
+        bg: "Пиша модулни и интеграционни тестове и участвам в прегледи на кода.",
+        tr: "Birim ve entegrasyon testleri yazıyor, kod incelemelerine katılıyorum."
+    },
     exp_role: { en: "Math & Programming Teacher", bg: "Учител по математика и програмиране", tr: "Matematik ve Programlama Öğretmeni" },
     exp_date: { en: "Jan 2026 - Present", bg: "Януари 2026 - до момента", tr: "Ocak 2026 - Günümüz" },
     exp_li1: {
